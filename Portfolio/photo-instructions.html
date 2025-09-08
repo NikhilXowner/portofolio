@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photo Integration Instructions</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            background: #0a0a0a;
+            color: white;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .photo-preview {
+            width: 300px;
+            height: 300px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 50%;
+            margin: 20px auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+        }
+        .photo-placeholder {
+            width: 100%;
+            height: 100%;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+            color: white;
+            backdrop-filter: blur(10px);
+        }
+        .instructions {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 20px;
+            border-radius: 15px;
+            margin: 20px 0;
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        .code-block {
+            background: rgba(0, 0, 0, 0.5);
+            padding: 15px;
+            border-radius: 10px;
+            margin: 10px 0;
+            font-family: monospace;
+            overflow-x: auto;
+        }
+        .highlight {
+            color: #4ade80;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Photo Integration Guide</h1>
+        
+        <div class="photo-preview">
+            <div class="photo-placeholder">
+                <i class="fas fa-user"></i>
+            </div>
+        </div>
+        
+        <div class="instructions">
+            <h2>How to Add Your Photo:</h2>
+            <p>To add your actual photo to the portfolio, follow these steps:</p>
+            
+            <h3>Step 1: Prepare Your Photo</h3>
+            <ul>
+                <li>Use a high-quality photo (at least 400x400 pixels)</li>
+                <li>Make sure the photo is well-lit and professional</li>
+                <li>Square aspect ratio works best for the circular crop</li>
+                <li>Save as JPG or PNG format</li>
+            </ul>
+            
+            <h3>Step 2: Add to Portfolio</h3>
+            <p>Replace the current image source in your HTML file:</p>
+            <div class="code-block">
+                &lt;img src="<span class="highlight">your-photo.jpg</span>" alt="Nikhil Prajapati" class="profile-photo"&gt;
+            </div>
+            
+            <h3>Step 3: Photo Enhancement Features</h3>
+            <ul>
+                <li>✅ Circular crop with smooth edges</li>
+                <li>✅ Hover zoom effect</li>
+                <li>✅ Professional border and shadow</li>
+                <li>✅ Responsive design</li>
+                <li>✅ Status indicator below photo</li>
+            </ul>
+            
+            <h3>Current Styling Applied:</h3>
+            <div class="code-block">
+.profile-img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 4px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    overflow: hidden;
+}
+
+.profile-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    transition: transform 0.3s ease;
+}
+            </div>
+        </div>
+        
+        <div class="instructions">
+            <h2>Photo Enhancement Tips:</h2>
+            <ul>
+                <li>Use a professional headshot with good lighting</li>
+                <li>Ensure your face is centered in the frame</li>
+                <li>Wear professional attire (like in your current photo)</li>
+                <li>Maintain a friendly, approachable expression</li>
+                <li>Consider using a neutral or professional background</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
